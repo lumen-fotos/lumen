@@ -23,6 +23,11 @@ h2 { font-size: 1.7rem; margin: 0 0 1.5rem }
 h3 { font-size: 1.1rem; margin: 0 0 .4rem }
 .chamada { font-size: 1.2rem; color: var(--suave); max-width: 40rem }
 
+.demonstracao { margin: 2.5rem 0 0 }
+.demonstracao video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px;
+  border: 1px solid var(--borda); background: var(--superficie); box-shadow: 0 10px 30px rgb(0 0 0 / .15) }
+.demonstracao figcaption { color: var(--suave); font-size: .95rem; margin-top: .6rem; text-align: center }
+
 .botoes { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2rem 0 1rem }
 .botao { display: inline-flex; align-items: baseline; gap: .5rem; padding: .85rem 1.3rem; border-radius: 10px;
   border: 1px solid var(--borda); background: var(--superficie); color: var(--texto); text-decoration: none; font-weight: 600 }
