@@ -1,0 +1,46 @@
+/* Esboço: cores do app (fundo #131416, azul #4c8dff); claro ou escuro conforme o sistema. */
+:root {
+  --fundo: #131416; --superficie: #1c1e21; --texto: #e6e8eb; --suave: #9aa0a6; --azul: #4c8dff; --borda: #2a2c30;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root { --fundo: #f7f8fa; --superficie: #ffffff; --texto: #1b1d20; --suave: #5b6168; --borda: #dde1e6; color-scheme: light }
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.6 system-ui, sans-serif }
+a { color: var(--azul) }
+main, .topo, footer { width: min(68rem, 92vw); margin: 0 auto }
+
+.topo { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 0 }
+.marca { display: flex; align-items: center; gap: .6rem; color: var(--texto); font-weight: 600; text-decoration: none }
+nav { display: flex; gap: 1.4rem }
+nav a { color: var(--suave); text-decoration: none }
+nav a:hover { color: var(--texto) }
+
+section { padding: 3.5rem 0 }
+h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin: 0 0 1rem; max-width: 18ch }
+h2 { font-size: 1.7rem; margin: 0 0 1.5rem }
+h3 { font-size: 1.1rem; margin: 0 0 .4rem }
+.chamada { font-size: 1.2rem; color: var(--suave); max-width: 40rem }
+
+.botoes { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2rem 0 1rem }
+.botao { display: inline-flex; align-items: baseline; gap: .5rem; padding: .85rem 1.3rem; border-radius: 10px;
+  border: 1px solid var(--borda); background: var(--superficie); color: var(--texto); text-decoration: none; font-weight: 600 }
+.botao small { font-weight: 400; color: var(--suave) }
+.botao.principal { background: var(--azul); border-color: var(--azul); color: #fff }
+.botao.principal small { color: #dce8ff }
+.versao, .aviso { color: var(--suave); font-size: .95rem; margin: .3rem 0 }
+
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem }
+.cartoes article { background: var(--superficie); border: 1px solid var(--borda); border-radius: 12px; padding: 1.3rem }
+.cartoes p { margin: 0; color: var(--suave) }
+
+.faixa { border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda) }
+.faixa ul, #instalar ul { padding-left: 1.2rem }
+.faixa li, #instalar li { margin: .5rem 0 }
+
+.colunas { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 2rem; margin-bottom: 2rem }
+pre { background: var(--superficie); border: 1px solid var(--borda); border-radius: 8px; padding: .9rem 1rem;
+  overflow-x: auto; font-size: .9rem }
+
+footer { padding: 2rem 0 3rem; color: var(--suave); font-size: .9rem; border-top: 1px solid var(--borda) }

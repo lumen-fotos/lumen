@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organizador de fotos</title>
+  <meta name="description" content="Organiza anos de fotos no seu computador: junta as parecidas, escolhe as melhores e separa prints e fotos ruins. Nada vai para a nuvem.">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <!-- Esboço da página de download (RNF08). Publicada no GitHub Pages do repositório público por
+       ferramentas/publicar_site.sh. Os links apontam para a versão mais recente do Releases; com JavaScript, o
+       script no fim troca pelos arquivos dela (versão e nomes vêm da API do GitHub). -->
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#"><img src="icone.svg" alt="" width="32" height="32"> Organizador de fotos</a>
+    <nav>
+      <a href="#recursos">O que faz</a>
+      <a href="#privacidade">Privacidade</a>
+      <a href="#instalar">Instalar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="destaque">
+      <h1>Anos de fotos, organizados no seu computador.</h1>
+      <p class="chamada">
+        Junta as fotos parecidas, escolhe as melhores de cada grupo e tira da frente prints, documentos e fotos
+        tremidas. Você revisa, decide e exporta. Nada vai para a nuvem.
+      </p>
+      <div class="botoes">
+        <a class="botao principal" id="baixar-deb" href="https://github.com/GabrielRinaldin/organizador-de-fotos-app/releases/latest">
+          Baixar para Ubuntu, Debian e Mint <small>.deb</small>
+        </a>
+        <a class="botao" id="baixar-appimage" href="https://github.com/GabrielRinaldin/organizador-de-fotos-app/releases/latest">
+          Outras distribuições <small>AppImage</small>
+        </a>
+      </div>
+      <p class="versao"><span id="versao">Versão mais recente</span> · Linux 64 bits · grátis, sem conta e sem anúncios</p>
+      <p class="aviso">Windows: em breve.</p>
+    </section>
+
+    <section id="recursos">
+      <h2>O que ele faz</h2>
+      <div class="cartoes">
+        <article>
+          <h3>Organiza por mês</h3>
+          <p>Lê as suas pastas, um Google Takeout ou um HD externo e monta uma biblioteca por mês, sem mexer nos
+            originais e sem ocupar espaço a mais no mesmo disco.</p>
+        </article>
+        <article>
+          <h3>Junta as parecidas</h3>
+          <p>As várias fotos da mesma cena ficam num grupo só, lado a lado, para você comparar e ficar com as
+            que valem a pena.</p>
+        </article>
+        <article>
+          <h3>Escolhe as melhores ★</h3>
+          <p>Marca a melhor de cada grupo pela nitidez, pela qualidade da foto e por todos sorrindo, olhando para
+            a câmera e de olhos abertos. Você troca com uma tecla.</p>
+        </article>
+        <article>
+          <h3>Separa as ruins</h3>
+          <p>Fotos tremidas ou com olhos fechados vão para uma pasta de revisão, com o motivo no nome.</p>
+        </article>
+        <article>
+          <h3>Tira da frente o que não é lembrança</h3>
+          <p>Prints, documentos, comida, ingressos e placas ficam numa triagem à parte, longe das fotos de
+            família e de viagem.</p>
+        </article>
+        <article>
+          <h3>Exporta para o Google Fotos</h3>
+          <p>Copia só as escolhidas para uma pasta, na ordem certa e com a data e o local que faltavam. É só
+            enviar a pasta.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacidade" class="faixa">
+      <h2>As suas fotos não saem do seu computador</h2>
+      <ul>
+        <li><strong>Sem nuvem e sem conta.</strong> A análise roda na sua máquina, e na placa de vídeo, se houver.</li>
+        <li><strong>Nada é apagado sem você pedir.</strong> A lixeira do app vai para a lixeira do sistema, de onde dá para restaurar.</li>
+        <li><strong>O que você decidiu fica.</strong> Ao processar fotos novas, os grupos que você revisou não mudam.</li>
+        <li>O app só se conecta à internet para baixar os modelos de análise na primeira vez e para ver se há
+          versão nova.</li>
+      </ul>
+    </section>
+
+    <section id="instalar">
+      <h2>Instalar</h2>
+      <div class="colunas">
+        <div>
+          <h3>Ubuntu, Debian, Mint (.deb)</h3>
+          <p>Abra o arquivo baixado na central de programas ou, no terminal, na pasta dele:</p>
+          <pre><code>sudo apt install ./organizador-de-fotos_<span class="versao-no-nome">X.Y.Z</span>_amd64.deb</code></pre>
+        </div>
+        <div>
+          <h3>Outras distribuições (AppImage)</h3>
+          <p>Permita a execução do arquivo e abra:</p>
+          <pre><code>chmod +x organizador-de-fotos_<span class="versao-no-nome">X.Y.Z</span>_amd64.AppImage
+./organizador-de-fotos_<span class="versao-no-nome">X.Y.Z</span>_amd64.AppImage</code></pre>
+        </div>
+      </div>
+      <h3>Antes de instalar</h3>
+      <ul>
+        <li>Linux de 64 bits, de 2023 em diante (Ubuntu 23.04, Debian 12, Mint 22 ou mais novos).</li>
+        <li>Na primeira vez, o app baixa os modelos de análise (cerca de 1,2 GB; com placa NVIDIA, mais 1,5 GB).
+          Se a conexão cair, continua de onde parou.</li>
+        <li>As versões novas aparecem sozinhas ao abrir o app: ele pergunta antes de atualizar.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Organizador de fotos · licença Apache-2.0 ·
+      <a href="https://github.com/GabrielRinaldin/organizador-de-fotos-app/releases">todas as versões</a></p>
+  </footer>
+
+  <script>
+    // troca os links da página da versão pelos arquivos dela; sem a API (limite, sem internet), ficam os da página
+    fetch('https://api.github.com/repos/GabrielRinaldin/organizador-de-fotos-app/releases/latest')
+      .then(resposta => resposta.ok ? resposta.json() : Promise.reject(resposta.status))
+      .then(versao => {
+        const arquivo = final => versao.assets.find(item => item.name.endsWith(final))
+        const deb = arquivo('_amd64.deb')
+        const appimage = arquivo('_amd64.AppImage')
+        if (deb) document.getElementById('baixar-deb').href = deb.browser_download_url
+        if (appimage) document.getElementById('baixar-appimage').href = appimage.browser_download_url
+        const numero = versao.tag_name.replace(/^v/, '')
+        document.getElementById('versao').textContent = `Versão ${numero}`
+        document.querySelectorAll('.versao-no-nome').forEach(parte => { parte.textContent = numero })
+      })
+      .catch(() => {})
+  </script>
+</body>
+</html>
