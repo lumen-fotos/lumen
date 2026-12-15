@@ -71,7 +71,7 @@
           <svg class="icone so-escuro"><use href="#i-sol"/></svg>
           <svg class="icone so-claro"><use href="#i-lua"/></svg>
         </button>
-        <a class="botao principal pequeno baixar-deb" href="https://github.com/GabrielRinaldin/lumen/releases/latest">
+        <a class="botao principal pequeno baixar-deb" href="https://github.com/lumen-fotos/lumen/releases/latest">
           <svg class="icone"><use href="#i-baixar"/></svg> Baixar
         </a>
       </div>
@@ -88,10 +88,10 @@
           frente prints e documentos. Você revisa, decide e exporta. Nada vai para a nuvem.
         </p>
         <div class="botoes">
-          <a class="botao principal baixar-deb" href="https://github.com/GabrielRinaldin/lumen/releases/latest">
+          <a class="botao principal baixar-deb" href="https://github.com/lumen-fotos/lumen/releases/latest">
             <svg class="icone"><use href="#i-baixar"/></svg> Baixar o .deb <small>Ubuntu, Debian, Mint</small>
           </a>
-          <a class="botao baixar-appimage" href="https://github.com/GabrielRinaldin/lumen/releases/latest">
+          <a class="botao baixar-appimage" href="https://github.com/lumen-fotos/lumen/releases/latest">
             AppImage <small>outras distribuições</small>
           </a>
         </div>
@@ -250,7 +250,7 @@
               <pre><code>sudo apt install ./lumen_<span class="versao-no-nome">*</span>_amd64.deb</code></pre>
               <button class="copiar" type="button" aria-label="Copiar o comando"><svg class="icone"><use href="#i-copiar"/></svg></button>
             </div>
-            <a class="botao principal baixar-deb" href="https://github.com/GabrielRinaldin/lumen/releases/latest">
+            <a class="botao principal baixar-deb" href="https://github.com/lumen-fotos/lumen/releases/latest">
               <svg class="icone"><use href="#i-baixar"/></svg> Baixar o .deb</a>
           </div>
           <div class="painel" role="tabpanel" id="painel-appimage" aria-labelledby="aba-appimage" hidden>
@@ -260,7 +260,7 @@
 ./lumen_<span class="versao-no-nome">*</span>_amd64.AppImage</code></pre>
               <button class="copiar" type="button" aria-label="Copiar os comandos"><svg class="icone"><use href="#i-copiar"/></svg></button>
             </div>
-            <a class="botao principal baixar-appimage" href="https://github.com/GabrielRinaldin/lumen/releases/latest">
+            <a class="botao principal baixar-appimage" href="https://github.com/lumen-fotos/lumen/releases/latest">
               <svg class="icone"><use href="#i-baixar"/></svg> Baixar o AppImage</a>
           </div>
         </div>
@@ -279,7 +279,7 @@
 
   <footer class="largura">
     <span><img src="icone.svg" alt="" width="20" height="20"> Lumen</span>
-    <a href="https://github.com/GabrielRinaldin/lumen/releases">Todas as versões</a>
+    <a href="https://github.com/lumen-fotos/lumen/releases">Todas as versões</a>
   </footer>
 
   <script>
@@ -318,7 +318,7 @@
     }))
 
     // links diretos para os arquivos da versão mais recente; sem a API, ficam os da página de versões
-    fetch('https://api.github.com/repos/GabrielRinaldin/lumen/releases/latest')
+    fetch('https://api.github.com/repos/lumen-fotos/lumen/releases/latest')
       .then(resposta => resposta.ok ? resposta.json() : Promise.reject(resposta.status))
       .then(versao => {
         const arquivo = final => versao.assets.find(item => item.name.endsWith(final))

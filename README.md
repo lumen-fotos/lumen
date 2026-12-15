@@ -5,9 +5,9 @@
 O Lumen junta as fotos parecidas, sugere a melhor de cada grupo, aponta as tremidas e de olhos fechados e tira da
 frente prints e documentos. Você revisa, decide e exporta. Nada vai para a nuvem.
 
-**[Baixar o Lumen](https://gabrielrinaldin.github.io/lumen/)** · [Todas as versões](https://github.com/GabrielRinaldin/lumen/releases)
+**[Baixar o Lumen](https://lumen-fotos.github.io/lumen/)** · [Todas as versões](https://github.com/lumen-fotos/lumen/releases)
 
-[![O Lumen organizando 15 fotos de exemplo](demo.jpg)](https://gabrielrinaldin.github.io/lumen/)
+[![O Lumen organizando 15 fotos de exemplo](demo.jpg)](https://lumen-fotos.github.io/lumen/)
 
 ## Como funciona
 
@@ -45,7 +45,7 @@ A análise roda na sua máquina, e na placa de vídeo, se houver.
 Requisitos: Linux de 64 bits, de 2023 em diante (Ubuntu 23.04, Debian 12, Mint 22 ou mais novos). Windows em
 breve.
 
-Baixe o arquivo da [versão mais recente](https://github.com/GabrielRinaldin/lumen/releases/latest).
+Baixe o arquivo da [versão mais recente](https://github.com/lumen-fotos/lumen/releases/latest).
 
 **Ubuntu, Debian, Mint (.deb):** abra o arquivo na central de programas ou, no terminal, na pasta dele:
 
@@ -77,5 +77,5 @@ repositório.
 
 ## Problemas e sugestões
 
-Abra uma [issue](https://github.com/GabrielRinaldin/lumen/issues). Não anexe fotos pessoais: uma descrição do que
+Abra uma [issue](https://github.com/lumen-fotos/lumen/issues). Não anexe fotos pessoais: uma descrição do que
 aconteceu e a versão do app bastam.
