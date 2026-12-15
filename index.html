@@ -7,18 +7,14 @@
   <meta name="description" content="Organiza anos de fotos no seu computador: junta as parecidas, escolhe as melhores e separa prints e fotos ruins. Nada vai para a nuvem.">
   <link rel="icon" href="icone.svg" type="image/svg+xml">
   <link rel="stylesheet" href="estilo.css">
-  <!-- Página de download (RNF08), publicada no GitHub Pages do repositório público por ferramentas/publicar_site.sh.
-       Os links apontam para a versão mais recente do Releases; com JavaScript, o script no fim troca pelos arquivos
-       dela (versão e nomes vêm da API do GitHub). A tela do app no topo é desenhada aqui: nenhuma foto no git. -->
   <script>
-    // tema antes de desenhar (sem piscar): o escolhido no botão ou o do sistema
+    // antes de desenhar, para não piscar
     document.documentElement.dataset.tema = localStorage.getItem('tema')
       || (matchMedia('(prefers-color-scheme: light)').matches ? 'claro' : 'escuro')
   </script>
 </head>
 <body>
   <svg class="oculto" aria-hidden="true">
-    <!-- ícones (traço, 24×24) -->
     <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></symbol>
     <symbol id="i-olho-fechado" viewBox="0 0 24 24"><path d="M2 10c2.5 3.5 6 5 10 5s7.5-1.5 10-5M4.5 13.5 3 16M9 15l-.7 2.8M15 15l.7 2.8M19.5 13.5 21 16"/></symbol>
     <symbol id="i-tremida" viewBox="0 0 24 24"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M3 9v6M21 9v6"/></symbol>
@@ -37,7 +33,6 @@
     <symbol id="i-copiar" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
     <symbol id="i-certo" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
 
-    <!-- a cena das miniaturas de exemplo: duas pessoas na praia, sem rosto de ninguém -->
     <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c38b"/><stop offset=".55" stop-color="#e98f6f"/><stop offset="1" stop-color="#8f7bb8"/></linearGradient>
     <symbol id="cena" viewBox="0 0 160 120">
       <rect width="160" height="120" fill="url(#ceu)"/>
@@ -288,7 +283,6 @@
   </footer>
 
   <script>
-    // tema: o botão alterna e guarda; sem escolha guardada, acompanha o sistema
     const raiz = document.documentElement
     document.querySelector('.tema').addEventListener('click', () => {
       raiz.dataset.tema = raiz.dataset.tema === 'claro' ? 'escuro' : 'claro'
@@ -298,7 +292,6 @@
       if (!localStorage.getItem('tema')) raiz.dataset.tema = evento.matches ? 'claro' : 'escuro'
     })
 
-    // abas do instalador (setas também trocam)
     const abas = [...document.querySelectorAll('[role=tab]')]
     const escolher = aba => abas.forEach(outra => {
       const ativa = outra === aba
@@ -317,7 +310,6 @@
       })
     })
 
-    // copiar o comando
     document.querySelectorAll('.copiar').forEach(botao => botao.addEventListener('click', () => {
       navigator.clipboard.writeText(botao.parentElement.querySelector('code').textContent).then(() => {
         botao.classList.add('copiado')
@@ -325,7 +317,7 @@
       })
     }))
 
-    // troca os links da página da versão pelos arquivos dela; sem a API (limite, sem internet), ficam os da página
+    // links diretos para os arquivos da versão mais recente; sem a API, ficam os da página de versões
     fetch('https://api.github.com/repos/GabrielRinaldin/lumen/releases/latest')
       .then(resposta => resposta.ok ? resposta.json() : Promise.reject(resposta.status))
       .then(versao => {
