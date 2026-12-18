@@ -94,8 +94,11 @@
           <a class="botao baixar-appimage" href="https://github.com/lumen-fotos/lumen/releases/latest">
             AppImage <small>outras distribuições</small>
           </a>
+          <a class="botao baixar-exe" href="https://github.com/lumen-fotos/lumen/releases/latest">
+            Windows <small>10 e 11</small>
+          </a>
         </div>
-        <p class="versao"><span class="versao-texto">Versão mais recente</span> · Linux 64 bits · Windows em breve</p>
+        <p class="versao"><span class="versao-texto">Versão mais recente</span> · Linux e Windows, 64 bits</p>
       </div>
 
       <figure class="janela" role="img"
@@ -243,6 +246,7 @@
           <div class="abas" role="tablist" aria-label="Formato do instalador">
             <button role="tab" id="aba-deb" aria-controls="painel-deb" aria-selected="true">Ubuntu, Debian, Mint <small>.deb</small></button>
             <button role="tab" id="aba-appimage" aria-controls="painel-appimage" aria-selected="false" tabindex="-1">Outras <small>AppImage</small></button>
+            <button role="tab" id="aba-exe" aria-controls="painel-exe" aria-selected="false" tabindex="-1">Windows <small>.exe</small></button>
           </div>
           <div class="painel" role="tabpanel" id="painel-deb" aria-labelledby="aba-deb">
             <p>Abra o arquivo baixado na central de programas ou, no terminal, na pasta dele:</p>
@@ -263,11 +267,20 @@
             <a class="botao principal baixar-appimage" href="https://github.com/lumen-fotos/lumen/releases/latest">
               <svg class="icone"><use href="#i-baixar"/></svg> Baixar o AppImage</a>
           </div>
+          <div class="painel" role="tabpanel" id="painel-exe" aria-labelledby="aba-exe" hidden>
+            <p>Abra o arquivo baixado: o Lumen instala só para o seu usuário, sem pedir senha de administrador.</p>
+            <p>Se aparecer "O Windows protegeu o computador", clique em <b>Mais informações</b> e depois em
+              <b>Executar assim mesmo</b>. O aviso aparece em programas novos que ainda não têm a assinatura paga
+              da Microsoft.</p>
+            <a class="botao principal baixar-exe" href="https://github.com/lumen-fotos/lumen/releases/latest">
+              <svg class="icone"><use href="#i-baixar"/></svg> Baixar para Windows</a>
+          </div>
         </div>
         <aside class="requisitos">
           <h3>Antes de instalar</h3>
           <ul>
-            <li>Linux de 64 bits, de 2023 em diante (Ubuntu 23.04, Debian 12, Mint 22 ou mais novos).</li>
+            <li>Linux de 64 bits, de 2023 em diante (Ubuntu 23.04, Debian 12, Mint 22 ou mais novos), ou Windows
+              10 ou 11 de 64 bits.</li>
             <li>Na primeira vez, o app baixa os modelos de análise: cerca de 1,2 GB, e mais 1,5 GB com placa NVIDIA.
               Se a conexão cair, continua de onde parou.</li>
             <li>As versões novas aparecem sozinhas ao abrir o app: ele pergunta antes de atualizar.</li>
@@ -317,6 +330,17 @@
       })
     }))
 
+    // no Windows, o instalador dele vem primeiro: no botão do topo, no destaque e na aba de instalar
+    if (/Windows/.test(navigator.userAgent)) {
+      document.querySelector('.topo .baixar-deb').classList.replace('baixar-deb', 'baixar-exe')
+      const botoes = document.querySelector('.destaque .botoes')
+      const exe = botoes.querySelector('.baixar-exe')
+      botoes.querySelectorAll('.botao').forEach(botao => botao.classList.toggle('principal', botao === exe))
+      exe.prepend(botoes.querySelector('.baixar-deb .icone'), ' ')
+      botoes.prepend(exe)
+      escolher(document.getElementById('aba-exe'))
+    }
+
     // links diretos para os arquivos da versão mais recente; sem a API, ficam os da página de versões
     fetch('https://api.github.com/repos/lumen-fotos/lumen/releases/latest')
       .then(resposta => resposta.ok ? resposta.json() : Promise.reject(resposta.status))
@@ -327,6 +351,7 @@
         }
         trocar('.baixar-deb', arquivo('_amd64.deb'))
         trocar('.baixar-appimage', arquivo('_amd64.AppImage'))
+        trocar('.baixar-exe', arquivo('_x64-setup.exe'))
         const numero = versao.tag_name.replace(/^v/, '')
         document.querySelector('.versao-texto').textContent = `Versão ${numero}`
         document.querySelectorAll('.versao-no-nome').forEach(parte => { parte.textContent = numero })
