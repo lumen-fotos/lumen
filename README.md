@@ -5,9 +5,9 @@
 O Lumen junta as fotos parecidas, sugere a melhor de cada grupo, aponta as tremidas e de olhos fechados e tira da
 frente prints e documentos. Você revisa, decide e exporta. Nada vai para a nuvem.
 
-**[Baixar o Lumen](https://lumen-fotos.github.io/lumen/)** · [Todas as versões](https://github.com/lumen-fotos/lumen/releases)
+**[Baixar o Lumen](https://lumen-fotos.github.io/)** · [Todas as versões](https://github.com/lumen-fotos/lumen/releases)
 
-[![O Lumen organizando 15 fotos de exemplo](demo.jpg)](https://lumen-fotos.github.io/lumen/)
+[![O Lumen organizando 15 fotos de exemplo](https://lumen-fotos.github.io/demo.jpg)](https://lumen-fotos.github.io/)
 
 ## Como funciona
 

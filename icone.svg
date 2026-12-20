@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- ícone do app: fotos empilhadas (desenho próprio; o tauri icon gera os tamanhos em src-tauri/icons) -->
-  <rect x="96" y="64" width="320" height="320" rx="36" fill="#2c2f34" transform="rotate(-8 256 224)"/>
-  <rect x="64" y="112" width="384" height="336" rx="40" fill="#4c8dff"/>
-  <rect x="96" y="144" width="320" height="224" rx="20" fill="#131416"/>
-  <circle cx="344" cy="208" r="30" fill="#f5c518"/>
-  <path d="M96 340 L200 236 L280 316 L320 280 L416 360 L416 348 Q416 368 396 368 L116 368 Q96 368 96 348 Z" fill="#3fb27f"/>
-</svg>
