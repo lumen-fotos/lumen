@@ -28,8 +28,8 @@ frente prints e documentos. Você revisa, decide e exporta. Nada vai para a nuve
   revisar de uma vez.
 - **Tira da frente o que não é lembrança:** prints, documentos, comida, ingressos e placas ficam numa triagem à
   parte.
-- **Exporta para o Google Fotos:** copia só as escolhidas para uma pasta, na ordem certa e com a data e o local que
-  faltavam.
+- **Exporta para o Google Fotos:** copia as fotos para uma pasta, menos as que você mandou para a lixeira, na ordem
+  certa e com a data e o local que faltavam.
 
 ## Privacidade
 
